@@ -67,7 +67,6 @@ class AdaptiveSimplePage extends StatelessWidget {
       floatingActionButton: floatingActionButton,
       drawer: drawer,
       endDrawer: endDrawer,
-      scaffoldKey: scaffoldKey,
       backgroundColor: backgroundColor,
       extendBodyBehindAppBar: extendBodyBehindAppBar,
       extendBody: extendBody ?? myPlatform.isIos,
